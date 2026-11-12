@@ -4,5 +4,6 @@
 .phpunit.cache
 .DS_Store
 .idea/
-.vscode/
 *.swp
+config.bat
+node_modules
